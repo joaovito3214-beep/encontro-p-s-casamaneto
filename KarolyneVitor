@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Encontro de Amigos</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --text: #222;
+      --muted: #666;
+      --accent: #000;
+      --border: #e5e5e5;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 80px 20px 60px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      font-weight: 500;
+    }
+
+    header p {
+      margin-top: 12px;
+      color: var(--muted);
+      max-width: 520px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 720px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 1.4rem;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .info p {
+      margin-bottom: 12px;
+    }
+
+    .gift-list ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .gift-list li {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .gift-list a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .gift-list a:hover {
+      text-decoration: underline;
+    }
+
+    form {
+      display: grid;
+      gap: 16px;
+    }
+
+    input, textarea, button {
+      padding: 12px;
+      font-size: 1rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      background: var(--accent);
+      color: #fff;
+      cursor: pointer;
+      border: none;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Encontro de Amigos</h1>
+    <p>Um momento simples para nos reunirmos no dia seguinte ao casamento. Sem formalidades, apenas boa conversa e presença.</p>
+  </header>
+
+  <section class="info">
+    <h2>Informações</h2>
+    <p><strong>Data:</strong> 21 de março de 2026</p>
+    <p><strong>Horário:</strong> A definir</p>
+    <p><strong>Local:</strong> A definir</p>
+    <p>Este encontro será algo informal, pensado para reunir amigos próximos. Mais detalhes serão atualizados aqui conforme definirmos.</p>
+  </section>
+
+  <section class="gift-list">
+    <h2>Lista de presentes</h2>
+    <ul>
+      <li><a href="#" target="_blank">Lista de presentes – Loja 1</a></li>
+      <li><a href="#" target="_blank">Lista de presentes – Loja 2</a></li>
+      <li><a href="#" target="_blank">Contribuição livre / PIX</a></li>
+    </ul>
+  </section>
+
+  <section class="rsvp">
+    <h2>Confirmação de presença</h2>
+    <form>
+      <input type="text" placeholder="Nome completo" required />
+      <input type="email" placeholder="E-mail" required />
+      <textarea rows="3" placeholder="Mensagem (opcional)"></textarea>
+      <button type="submit">Confirmar presença</button>
+    </form>
+    <p style="margin-top:12px; color: var(--muted); font-size: 0.9rem;">* Este formulário é apenas visual. A integração pode ser feita com Google Forms, Formspree ou similar.</p>
+  </section>
+
+  <footer>
+    <p>Karolyne & Vitor</p>
+    <p>Encontro pós-casamento</p>
+  </footer>
+
+</body>
+</html>
